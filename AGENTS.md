@@ -4,6 +4,8 @@ wlanpi-bluetooth is the Debian package that gives the WLAN Pi Bluetooth
 management access: the `bt-agent`, `bt-network` and `bt-timedpair` services,
 the systemd network units for `pan0`, and `usr/bin/wlanpi-bt-adapter`.
 
+Follow the org-wide agent guidance in [WLAN-Pi/developers](https://github.com/WLAN-Pi/developers/blob/main/agents/AGENTS.md).
+
 ## Every change
 
 - Comments explain why, not what. Keep a comment only for what the code
